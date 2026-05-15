@@ -1,0 +1,42 @@
+body {
+  background:azure;
+}
+
+p {
+  color: #8332AC;
+  font-family: serif;
+}
+
+
+h2 {
+  font-weight: bold;
+  color: #F62DAE;
+  font-family: fantasy;
+}
+
+.trifleThree {
+  height: 450px;
+  width: 400px;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+header{
+  background-color: #F62DAE;
+  padding: 10px;
+  text-align: center;
+}
+
+ul.topnav li a {
+  display: block;
+  color: #F62DAE;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover {
+  background-color: #5438DC;
+  color: black;
+}

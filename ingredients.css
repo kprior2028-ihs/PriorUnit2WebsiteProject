@@ -1,0 +1,48 @@
+body {
+  background: #90D7FF;
+}
+
+ol {
+  color: #F62DAE;
+  font-family: serif;
+  font-weight: bold;
+}
+
+h2 {
+  font-weight: bold;
+  color: #8332AC;
+  font-family: fantasy;
+  text-align: center
+}
+
+.trifleTwo {
+  height: 400px;
+  width: 600px;
+  float: center;
+}
+
+a {
+  color:floralwhite;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+header{
+  background-color: #F62DAE;
+  padding: 10px;
+  text-align: center;
+}
+
+ul.topnav li a {
+  display: block;
+  color: #F62DAE;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover {
+  background-color: #5438DC;
+  color: black;
+}
